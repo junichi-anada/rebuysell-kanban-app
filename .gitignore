@@ -1,0 +1,19 @@
+# v-office symlink（実体はv-officeリポジトリで管理）
+.agent
+docs
+
+# Environment
+.env
+.env.backup
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build
+dist/
+node_modules/
